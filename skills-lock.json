@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "kotlin-specialist": {
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "computedHash": "3faa15c1439778f02de47429bffd7987acbb968482c9b1e9187c8a4e18aa364a"
+    },
+    "mobile-android-design": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "computedHash": "f664cf000475eb1fb2e61dfdbdfd311cca595154ddc63e76ac6444a07b86346a"
+    }
+  }
+}
